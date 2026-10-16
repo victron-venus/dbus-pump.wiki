@@ -19,4 +19,4 @@ Use observations first. A restart may close the valve.
 
 Record software/firmware versions, sanitized units/configuration and fresh
 HA/D-Bus comparisons. Distinguish local mocked tests from physical device checks.
-[Complete diagnosis and acceptance guide](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/docs/operator/troubleshooting.md).
+[Complete diagnosis and acceptance guide](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/docs/operator/troubleshooting.md).

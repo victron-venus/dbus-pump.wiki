@@ -3,8 +3,8 @@
 [Wiki home](https://github.com/victron-venus/dbus-pump/wiki/Home) · [Calibration](https://github.com/victron-venus/dbus-pump/wiki/Calibration)
 
 Keep credentials in `local_config.py`, outside version control. Use
-[the configuration example](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/local_config.example.py) and
-[full reference](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/docs/operator/configuration.md).
+[the configuration example](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/local_config.example.py) and
+[full reference](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/docs/operator/configuration.md).
 
 ```python
 HA_WATER_LEVEL_ENTITY = "sensor.water_level_2_water_level"

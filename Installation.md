@@ -24,4 +24,4 @@ marker. Check actual HA/D-Bus values after startup, not only process status.
 device copy. Package updates normally preserve device configuration. A restart
 can send a valve-close request even with AUTO disabled.
 
-[Full installation, firmware coexistence, rollback and uninstall guide](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/docs/operator/installation.md).
+[Full installation, firmware coexistence, rollback and uninstall guide](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/docs/operator/installation.md).

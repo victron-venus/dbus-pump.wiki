@@ -2,8 +2,8 @@
 
 [Wiki home](https://github.com/victron-venus/dbus-pump/wiki/Home)
 
-[English](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/README.md) · [Русский](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/README.ru.md) ·
-[Deutsch](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/README.de.md) · [Nederlands](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/README.nl.md)
+[English](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/README.md) · [Русский](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/README.ru.md) ·
+[Deutsch](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/README.de.md) · [Nederlands](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/README.nl.md)
 
 Set `LANGUAGE = "en"`, `"ru"`, `"de"` or `"nl"` in `local_config.py`.
 Locale variants normalize to their base language; unsupported languages use
@@ -20,4 +20,4 @@ and development guidance. Detailed wiki/operator prose and SVG labels are Englis
 translated READMEs provide localized alternative text for the diagrams. Historical
 release evidence is not claimed to be translated.
 
-[Full translation workflow and catalog](https://github.com/victron-venus/dbus-pump/blob/7d07e481f722b3cc984503f9388f8c9226e53cf1/docs/operator/localization.md).
+[Full translation workflow and catalog](https://github.com/victron-venus/dbus-pump/blob/9a37e5bc81b5fc39a10bb9203a925d44d1df8266/docs/operator/localization.md).
